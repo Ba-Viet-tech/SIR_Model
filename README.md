@@ -1,7 +1,5 @@
 # Stochastic SIR Epidemic Model
 
-## English
-
 ### Project overview
 This project implements a stochastic SIR (Susceptible–Infected–Recovered) model to simulate the spread of an infectious disease in a closed population. It tracks the number of susceptible, infected, and recovered individuals over time and visualizes the results across multiple simulation runs.
 
